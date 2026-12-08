@@ -6,7 +6,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&height=50&lines=Forward+Deployed+AI+Engineer;LLM-as-a-Judge+and+evaluation+systems;Agentic+AI+with+Claude+Agent+SDK+and+MCP;RAG+and+hybrid+search;Quality+gates+for+AI-built+software" alt="Typing animation: Forward Deployed AI Engineer, LLM-as-a-Judge, Agentic AI with Claude Agent SDK and MCP, RAG" />
 </a>
 
+<h3>🌐 <a href="https://personal-website.rijul-ec21.workers.dev">Portfolio</a></h3>
+
 <p>
+  <a href="https://personal-website.rijul-ec21.workers.dev"><img src="https://img.shields.io/badge/Portfolio-Visit_site-ff3b1d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website" /></a>
   <a href="https://www.linkedin.com/in/rijul-bhardwaj-22206629a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/RijulBhardwaj?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
   <img src="https://komarev.com/ghpvc/?username=RijulBhardwaj&label=Profile+views&color=0e75b6&style=for-the-badge" alt="Profile views" />
