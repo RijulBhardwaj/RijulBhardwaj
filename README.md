@@ -197,14 +197,14 @@ These are private repositories, so there are no links.
 <td width="50%" valign="top">
 
 **Fitness Intelligence Platform**<br>
-Embeddable AI fitness and nutrition chat widget. Answers are grounded in a 66-document corpus (RAG) and a deterministic calorie and macro engine, so the model explains numbers instead of inventing them. Cloudflare Workers, Workers AI, Supabase Postgres with pgvector, streaming over SSE, per-tenant Row-Level Security, DSAR export and erasure, 10 ADRs, 31 Vitest tests in CI.<br><br>
+Embeddable AI fitness and nutrition chat widget. Answers are grounded in a 66-document corpus (RAG) and a deterministic calorie and macro engine, so the model explains numbers instead of inventing them. Cloudflare Workers, Workers AI, Supabase Postgres with pgvector, streaming over SSE, per-tenant Row-Level Security, DSAR export and erasure, 12 ADRs, 1,597 Vitest tests in CI.<br><br>
 Private repository: code and live demo available on request.
 
 </td>
 <td width="50%" valign="top">
 
 **Lynceon AI**<br>
-Evidence-reporting service for reviewing content that may be synthetic. It returns a signed report of what each tool found, did not find, or could not check, and never a single "AI probability". Supabase Edge Functions, JCS-signed reports with RFC 3161 timestamps, a hash-chained audit log and an offline verifier. 93 live end-to-end checks passed.<br><br>
+Evidence-reporting service for reviewing content that may be synthetic. It returns a signed report of what each tool found, did not find, or could not check, and never a single "AI probability". Supabase Edge Functions, JCS-signed reports with RFC 3161 timestamps, a hash-chained audit log and an offline verifier. 96 live end-to-end checks passed.<br><br>
 Private repository: code and live demo available on request.
 
 </td>
