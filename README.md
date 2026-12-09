@@ -19,6 +19,8 @@
 
 ## About
 
+**Rijul Bhardwaj** is an AI engineer at Accion Labs in Bengaluru, India, who builds multi-agent systems on Claude and the Model Context Protocol (MCP), LLM-as-a-Judge evaluation, quality gates for AI-built software, and grounded RAG. Portfolio: [personal-website.rijul-ec21.workers.dev](https://personal-website.rijul-ec21.workers.dev) · LinkedIn: [rijul-bhardwaj-22206629a](https://www.linkedin.com/in/rijul-bhardwaj-22206629a/).
+
 - 🤖 AI Engineer at **Accion Labs** (Delivery unit), working as a forward-deployed engineer for an enterprise client.
 - 🧪 Building **LLM-as-a-Judge** evaluation, multi-agent orchestration (Claude Agent SDK, MCP) and a production-readiness assurance system: 5 evaluation lanes, 8 quality gates, 12 engineering dimensions.
 - 🔎 Building grounded AI with **RAG** and hybrid search, with measured results instead of guesses.
